@@ -6,21 +6,24 @@
 
 - Kavşaklardaki araç akışını ve bekleme sürelerini modellemek
 - Otoparkların anlık doluluğunu takip etmek ve sürücüleri boş yerlere yönlendirmek
-- Farklı stratejileri (sabit/uyarlanabilir sinyal süreleri, yönlendirme kuralları) aynı senaryo üzerinde karşılaştırmak
+- Farklı yapay zekâ seviyelerini ve stratejileri aynı senaryo üzerinde karşılaştırmak
 
-## Planlanan Bileşenler
+## Teknolojiler
 
-| Bileşen | Açıklama |
-|---|---|
-| Yol ağı | Kavşaklar ve yollardan oluşan şehir modeli |
-| Araç üretici | Zamana bağlı trafik talebi oluşturma |
-| Sinyal kontrolü | Trafik ışığı zamanlama stratejileri |
-| Otopark yönetimi | Kapasite, doluluk ve yönlendirme |
-| Raporlama | Ortalama bekleme süresi, doluluk oranı, park arama süresi gibi metrikler |
+- **Java 21** + **Maven**
+- **JavaFX 21** (arayüz)
+- **SQL** — SQLite (JDBC)
+- **JUnit 5** (test)
+
+## Yol Haritası
+
+Proje kademeler halinde ilerler ve her kademe bir **güvenli durak** ile biter. Güvenli durak, projenin o noktada teslim edilebilir olduğu ara hedeftir. Simülasyon otomobil, motosiklet, kamyon ve tırın yer aldığı düz bir yol ile basit bir otoparkla başlar. Kullanıcı istediği aracı seçip sürebilir. Diğer araçların yapay zekâsı kademeler ilerledikçe kullanıcıya daha karmaşık tepkiler verir.
+
+Ayrıntılı plan: [docs/PROJE_PLANI.md](docs/PROJE_PLANI.md)
 
 ## Durum
 
-Proje başlangıç aşamasındadır. Kurulum ve kullanım adımları kod eklendikçe bu dosyaya yazılacaktır.
+Proje başlangıç aşamasındadır (Kademe 0). Kurulum ve kullanım adımları kod eklendikçe bu dosyaya yazılacaktır.
 
 ## Katkı
 
